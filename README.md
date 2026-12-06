@@ -12,6 +12,13 @@ Portofolio lengkap: [dikri-shadow.github.io/Portfolio](https://dikri-shadow.gith
 - **[SundaLang](https://github.com/Dikri-Shadow/SundaLang)** — bahasa pemrograman berbahasa Sunda loma Sukabumi, lengkap dengan interpreter asli dan REPL.
 - **[Portfolio](https://github.com/Dikri-Shadow/Portfolio)** — situs portofolio ini, React dan TypeScript, live di GitHub Pages.
 
+## Proyek terbuka untuk UMKM dan freelancer
+
+- **[chatbot-faq-umkm](https://github.com/Dikri-Shadow/chatbot-faq-umkm)** — chatbot FAQ rule-based yang bisa ditempel di website mana pun, ringkasan order diteruskan ke WhatsApp. [Demo live](https://dikri-shadow.github.io/chatbot-faq-umkm/)
+- **[landing-umkm-template](https://github.com/Dikri-Shadow/landing-umkm-template)** — template landing page UMKM mobile-first, isi cukup diganti dari satu file config. [Demo live](https://dikri-shadow.github.io/landing-umkm-template/)
+- **[kalkulator-harga-jasa](https://github.com/Dikri-Shadow/kalkulator-harga-jasa)** — kalkulator harga jasa freelance, ringkasan penawarannya siap salin ke WhatsApp. [Demo live](https://dikri-shadow.github.io/kalkulator-harga-jasa/)
+- **[n8n-workflow-umkm](https://github.com/Dikri-Shadow/n8n-workflow-umkm)** — contoh workflow n8n siap impor: chatbot FAQ, pencatatan order, pengingat follow-up pelanggan.
+
 ## Yang bisa saya kerjakan
 
 - Landing page dan website UMKM, demo jadi dibuat dulu sebelum kamu memutuskan
